@@ -508,3 +508,50 @@ section:target {
         background-color: #e8f2e4;
     }
 }
+
+
+
+
+
+
+.evidencia-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #ead9e9;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    transition: transform 0.3s;
+}
+
+.evidencia-card:hover {
+    transform: translateY(-5px);
+}
+
+.evidencia-icono {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.evidencia-card h3 {
+    color: #35283e;
+    margin-bottom: 10px;
+}
+
+.evidencia-card p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.btn-evidencia {
+    display: inline-block;
+    background: #754b82;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.btn-evidencia:hover {
+    background: #563461;
+}
